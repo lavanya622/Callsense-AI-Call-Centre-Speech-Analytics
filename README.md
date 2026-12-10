@@ -85,7 +85,7 @@ The goal is to make customer conversations easier to understand and analyze.
 
 ```text
 Call_Centre_Speech_Analytics/
-│__ ScreeShorts\
+│__ ScreenShorts\
      - Dashboard.png
      - Analyze_call.png
      - About.png
