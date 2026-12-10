@@ -1,0 +1,14 @@
+@"
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+uploaded_call.*
+*.mp3
+*.wav
+*.m4a
+*.ogg
+*.flac
+.DS_Store
+"@ | Out-File -Encoding utf8 .gitignore

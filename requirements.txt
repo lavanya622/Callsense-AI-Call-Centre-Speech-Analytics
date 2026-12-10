@@ -1,0 +1,8 @@
+
+pandas
+numpy
+torch
+transformers
+streamlit
+sentencepiece
+openai-whisper
